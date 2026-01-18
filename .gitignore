@@ -1,0 +1,63 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# =========================
+# PyGame Zero / PyGame
+# =========================
+*.log
+*.sav
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Sistema Operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Testes / Coverage
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# Build / Distribuição
+# =========================
+build/
+dist/
+*.spec
+
+# =========================
+# Assets gerados automaticamente
+# (ex: exportações, cache de áudio/imagem)
+# =========================
+assets/cache/
+assets/tmp/
+
+# =========================
+# Jupyter / Experimentos
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs gerais
+# =========================
+logs/

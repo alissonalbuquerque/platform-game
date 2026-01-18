@@ -1,0 +1,1 @@
+from .config import WIDTH, HEIGHT, TITLE
